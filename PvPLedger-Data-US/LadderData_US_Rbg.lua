@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-11-30",
-    generatedAt = "2026-11-30T00:15:37Z",
+    generatedAt = "2026-11-30T08:38:53Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1005,
@@ -1761,15 +1761,6 @@ PvPLedgerLadderData.US.rbg = {
             wins = 22,
             losses = 19,
             faction = "HORDE",
-        },
-        ["diëmonds-proudmoore"] = {
-            displayName = "Diëmonds-proudmoore",
-            specKey = "",
-            rating = 1643,
-            rank = 892,
-            wins = 20,
-            losses = 22,
-            faction = "ALLIANCE",
         },
         ["dmtsoulx-jaedenar"] = {
             displayName = "Dmtsoulx-jaedenar",
@@ -8816,6 +8807,15 @@ PvPLedgerLadderData.US.rbg = {
             rank = 127,
             wins = 55,
             losses = 61,
+            faction = "ALLIANCE",
+        },
+        ["yvl-proudmoore"] = {
+            displayName = "Yvl-proudmoore",
+            specKey = "",
+            rating = 1643,
+            rank = 892,
+            wins = 20,
+            losses = 22,
             faction = "ALLIANCE",
         },
         ["yyv-malganis"] = {
