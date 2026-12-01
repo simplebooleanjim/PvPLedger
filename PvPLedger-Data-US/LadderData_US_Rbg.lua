@@ -2,12 +2,12 @@
 PvPLedgerLadderData = PvPLedgerLadderData or {}
 PvPLedgerLadderData.US = PvPLedgerLadderData.US or {}
 PvPLedgerLadderData.US.rbg = {
-    snapshotId = "us-rbg-s42-2026-11-30",
+    snapshotId = "us-rbg-s42-2026-12-01",
     region = "US",
     bracket = "rbg",
     season = 42,
-    snapshotDate = "2026-11-30",
-    generatedAt = "2026-11-30T21:41:27Z",
+    snapshotDate = "2026-12-01",
+    generatedAt = "2026-12-01T10:12:38Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1005,
@@ -4631,7 +4631,7 @@ PvPLedgerLadderData.US.rbg = {
             rank = 45,
             wins = 74,
             losses = 44,
-            faction = "HORDE",
+            faction = "ALLIANCE",
         },
         ["lowkeyglað-tichondrius"] = {
             displayName = "Lowkeyglað-tichondrius",
