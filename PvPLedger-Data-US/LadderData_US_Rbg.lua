@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-07",
-    generatedAt = "2026-12-07T10:19:48Z",
+    generatedAt = "2026-12-07T23:57:45Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -6019,15 +6019,6 @@ PvPLedgerLadderData.US.rbg = {
             losses = 35,
             faction = "HORDE",
         },
-        ["playerhldkxf-icecrown"] = {
-            displayName = "PlayerHLDKXF-icecrown",
-            specKey = "",
-            rating = 2004,
-            rank = 294,
-            wins = 59,
-            losses = 69,
-            faction = "ALLIANCE",
-        },
         ["plexx-zuluhed"] = {
             displayName = "Plexx-zuluhed",
             specKey = "",
@@ -8555,6 +8546,15 @@ PvPLedgerLadderData.US.rbg = {
             rank = 388,
             wins = 26,
             losses = 16,
+            faction = "ALLIANCE",
+        },
+        ["whoabrochill-icecrown"] = {
+            displayName = "Whoabrochill-icecrown",
+            specKey = "",
+            rating = 2004,
+            rank = 294,
+            wins = 59,
+            losses = 69,
             faction = "ALLIANCE",
         },
         ["whoshotyá-area52"] = {
