@@ -2,12 +2,12 @@
 PvPLedgerLadderData = PvPLedgerLadderData or {}
 PvPLedgerLadderData.US = PvPLedgerLadderData.US or {}
 PvPLedgerLadderData.US.rbg = {
-    snapshotId = "us-rbg-s42-2026-12-16",
+    snapshotId = "us-rbg-s42-2026-12-17",
     region = "US",
     bracket = "rbg",
     season = 42,
-    snapshotDate = "2026-12-16",
-    generatedAt = "2026-12-16T19:48:01Z",
+    snapshotDate = "2026-12-17",
+    generatedAt = "2026-12-17T01:18:28Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1000,
@@ -5713,6 +5713,15 @@ PvPLedgerLadderData.US.rbg = {
             losses = 32,
             faction = "ALLIANCE",
         },
+        ["ontheloose-area52"] = {
+            displayName = "Ontheloose-area-52",
+            specKey = "",
+            rating = 1969,
+            rank = 330,
+            wins = 43,
+            losses = 26,
+            faction = "HORDE",
+        },
         ["opapapao-tichondrius"] = {
             displayName = "Opapapao-tichondrius",
             specKey = "",
@@ -7961,15 +7970,6 @@ PvPLedgerLadderData.US.rbg = {
             rank = 612,
             wins = 20,
             losses = 6,
-            faction = "HORDE",
-        },
-        ["travisrott-area52"] = {
-            displayName = "Travisrott-area-52",
-            specKey = "",
-            rating = 1969,
-            rank = 330,
-            wins = 43,
-            losses = 26,
             faction = "HORDE",
         },
         ["treesomex-stormrage"] = {
