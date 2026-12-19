@@ -1,20 +1,20 @@
 {
   "region": "US",
   "generatedDate": "2026-12-19",
-  "generatedAt": "2026-12-19T13:53:22Z",
+  "generatedAt": "2026-12-19T18:08:04Z",
   "brackets": {
     "blitz": {
       "snapshotId": "us-blitz-s42-2026-12-19",
       "source": "blizzard-api",
       "season": 42,
-      "listedPlayers": 34307,
+      "listedPlayers": 34309,
       "file": "LadderData_US_Blitz.lua"
     },
     "shuffle": {
       "snapshotId": "us-shuffle-s42-2026-12-19",
       "source": "blizzard-api",
       "season": 42,
-      "listedPlayers": 34787,
+      "listedPlayers": 34756,
       "file": "LadderData_US_Shuffle.lua"
     },
     "rbg": {
