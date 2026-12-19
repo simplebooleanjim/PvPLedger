@@ -2,12 +2,12 @@
 PvPLedgerLadderData = PvPLedgerLadderData or {}
 PvPLedgerLadderData.US = PvPLedgerLadderData.US or {}
 PvPLedgerLadderData.US.rbg = {
-    snapshotId = "us-rbg-s42-2026-12-18",
+    snapshotId = "us-rbg-s42-2026-12-19",
     region = "US",
     bracket = "rbg",
     season = 42,
-    snapshotDate = "2026-12-18",
-    generatedAt = "2026-12-18T23:06:23Z",
+    snapshotDate = "2026-12-19",
+    generatedAt = "2026-12-19T02:10:39Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1003,
@@ -2914,8 +2914,8 @@ PvPLedgerLadderData.US.rbg = {
             losses = 70,
             faction = "HORDE",
         },
-        ["gontou-zuljin"] = {
-            displayName = "Gontou-zuljin",
+        ["gonto-emeralddream"] = {
+            displayName = "Gonto-emerald-dream",
             specKey = "",
             rating = 2226,
             rank = 116,
