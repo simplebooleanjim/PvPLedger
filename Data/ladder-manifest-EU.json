@@ -1,41 +1,41 @@
 {
   "region": "EU",
-  "generatedDate": "2026-11-20",
-  "generatedAt": "2026-11-20T17:34:49Z",
+  "generatedDate": "2026-12-20",
+  "generatedAt": "2026-12-20T19:50:18Z",
   "brackets": {
     "blitz": {
-      "snapshotId": "eu-blitz-s42-2026-11-20",
+      "snapshotId": "eu-blitz-s42-2026-12-20",
       "source": "blizzard-api",
       "season": 42,
-      "listedPlayers": 33335,
+      "listedPlayers": 33844,
       "file": "LadderData_EU_Blitz.lua"
     },
     "shuffle": {
-      "snapshotId": "eu-shuffle-s42-2026-11-20",
+      "snapshotId": "eu-shuffle-s42-2026-12-20",
       "source": "blizzard-api",
       "season": 42,
-      "listedPlayers": 34668,
+      "listedPlayers": 34984,
       "file": "LadderData_EU_Shuffle.lua"
     },
     "rbg": {
-      "snapshotId": "eu-rbg-s42-2026-11-20",
-      "source": "blizzard-api",
-      "season": 42,
-      "listedPlayers": 1042,
-      "file": "LadderData_EU_Rbg.lua"
-    },
-    "arena2v2": {
-      "snapshotId": "eu-arena2v2-s42-2026-11-20",
+      "snapshotId": "eu-rbg-s42-2026-12-20",
       "source": "blizzard-api",
       "season": 42,
       "listedPlayers": 1002,
+      "file": "LadderData_EU_Rbg.lua"
+    },
+    "arena2v2": {
+      "snapshotId": "eu-arena2v2-s42-2026-12-20",
+      "source": "blizzard-api",
+      "season": 42,
+      "listedPlayers": 1001,
       "file": "LadderData_EU_Arena2v2.lua"
     },
     "arena3v3": {
-      "snapshotId": "eu-arena3v3-s42-2026-11-20",
+      "snapshotId": "eu-arena3v3-s42-2026-12-20",
       "source": "blizzard-api",
       "season": 42,
-      "listedPlayers": 1000,
+      "listedPlayers": 1004,
       "file": "LadderData_EU_Arena3v3.lua"
     }
   }
