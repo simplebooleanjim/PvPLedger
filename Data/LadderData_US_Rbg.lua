@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-21",
-    generatedAt = "2026-12-21T08:54:41Z",
+    generatedAt = "2026-12-21T18:39:44Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1000,
@@ -6019,6 +6019,15 @@ PvPLedgerLadderData.US.rbg = {
             losses = 35,
             faction = "HORDE",
         },
+        ["playerpthmvm-stormrage"] = {
+            displayName = "PlayerPTHMVM-stormrage",
+            specKey = "",
+            rating = 1691,
+            rank = 791,
+            wins = 16,
+            losses = 15,
+            faction = "ALLIANCE",
+        },
         ["plexx-zuluhed"] = {
             displayName = "Plexx-zuluhed",
             specKey = "",
@@ -7980,15 +7989,6 @@ PvPLedgerLadderData.US.rbg = {
             wins = 20,
             losses = 6,
             faction = "HORDE",
-        },
-        ["treesomex-stormrage"] = {
-            displayName = "Treesomex-stormrage",
-            specKey = "",
-            rating = 1691,
-            rank = 791,
-            wins = 16,
-            losses = 15,
-            faction = "ALLIANCE",
         },
         ["trinitystar-zuljin"] = {
             displayName = "Trinitystar-zuljin",
