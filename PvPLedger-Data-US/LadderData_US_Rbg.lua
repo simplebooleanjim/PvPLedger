@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-22",
-    generatedAt = "2026-12-22T15:19:27Z",
+    generatedAt = "2026-12-22T20:59:09Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1000,
@@ -2777,6 +2777,15 @@ PvPLedgerLadderData.US.rbg = {
             rank = 539,
             wins = 25,
             losses = 45,
+            faction = "ALLIANCE",
+        },
+        ["ggjustletemw-stormrage"] = {
+            displayName = "Ggjustletemw-stormrage",
+            specKey = "",
+            rating = 1691,
+            rank = 791,
+            wins = 16,
+            losses = 15,
             faction = "ALLIANCE",
         },
         ["ghettostar-emeralddream"] = {
@@ -6018,15 +6027,6 @@ PvPLedgerLadderData.US.rbg = {
             wins = 40,
             losses = 35,
             faction = "HORDE",
-        },
-        ["playerpthmvm-stormrage"] = {
-            displayName = "PlayerPTHMVM-stormrage",
-            specKey = "",
-            rating = 1691,
-            rank = 791,
-            wins = 16,
-            losses = 15,
-            faction = "ALLIANCE",
         },
         ["plexx-zuluhed"] = {
             displayName = "Plexx-zuluhed",
