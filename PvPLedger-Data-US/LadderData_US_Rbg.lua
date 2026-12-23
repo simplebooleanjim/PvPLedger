@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-23",
-    generatedAt = "2026-12-23T07:17:53Z",
+    generatedAt = "2026-12-23T15:04:05Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1000,
@@ -853,6 +853,15 @@ PvPLedgerLadderData.US.rbg = {
             losses = 38,
             faction = "ALLIANCE",
         },
+        ["brknqt-tichondrius"] = {
+            displayName = "Brknqt-tichondrius",
+            specKey = "",
+            rating = 1985,
+            rank = 314,
+            wins = 35,
+            losses = 23,
+            faction = "ALLIANCE",
+        },
         ["brogeondrick-tichondrius"] = {
             displayName = "Brogeondrick-tichondrius",
             specKey = "",
@@ -861,15 +870,6 @@ PvPLedgerLadderData.US.rbg = {
             wins = 19,
             losses = 7,
             faction = "HORDE",
-        },
-        ["brokenr-tichondrius"] = {
-            displayName = "Brokenr-tichondrius",
-            specKey = "",
-            rating = 1985,
-            rank = 314,
-            wins = 35,
-            losses = 23,
-            faction = "ALLIANCE",
         },
         ["brolik-sargeras"] = {
             displayName = "Brolik-sargeras",
