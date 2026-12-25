@@ -2,12 +2,12 @@
 PvPLedgerLadderData = PvPLedgerLadderData or {}
 PvPLedgerLadderData.US = PvPLedgerLadderData.US or {}
 PvPLedgerLadderData.US.rbg = {
-    snapshotId = "us-rbg-s42-2026-12-24",
+    snapshotId = "us-rbg-s42-2026-12-25",
     region = "US",
     bracket = "rbg",
     season = 42,
-    snapshotDate = "2026-12-24",
-    generatedAt = "2026-12-24T14:51:40Z",
+    snapshotDate = "2026-12-25",
+    generatedAt = "2026-12-25T00:37:18Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1000,
