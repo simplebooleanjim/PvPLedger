@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-26",
-    generatedAt = "2026-12-26T17:31:38Z",
+    generatedAt = "2026-12-26T21:06:12Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -4534,15 +4534,6 @@ PvPLedgerLadderData.US.rbg = {
             losses = 15,
             faction = "HORDE",
         },
-        ["lovissia-tichondrius"] = {
-            displayName = "Lovissia-tichondrius",
-            specKey = "",
-            rating = 2517,
-            rank = 47,
-            wins = 78,
-            losses = 46,
-            faction = "ALLIANCE",
-        },
         ["lowkeyglað-tichondrius"] = {
             displayName = "Lowkeyglað-tichondrius",
             specKey = "",
@@ -6827,6 +6818,15 @@ PvPLedgerLadderData.US.rbg = {
             rank = 48,
             wins = 83,
             losses = 61,
+            faction = "ALLIANCE",
+        },
+        ["salori-tichondrius"] = {
+            displayName = "Salori-tichondrius",
+            specKey = "",
+            rating = 2517,
+            rank = 47,
+            wins = 78,
+            losses = 46,
             faction = "ALLIANCE",
         },
         ["sanare-ragnaros"] = {
