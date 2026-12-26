@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-26",
-    generatedAt = "2026-12-26T11:57:56Z",
+    generatedAt = "2026-12-26T17:31:38Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -266,15 +266,6 @@ PvPLedgerLadderData.US.rbg = {
             rank = 489,
             wins = 23,
             losses = 6,
-            faction = "ALLIANCE",
-        },
-        ["apeaggro-tichondrius"] = {
-            displayName = "Apeaggro-tichondrius",
-            specKey = "",
-            rating = 2050,
-            rank = 250,
-            wins = 37,
-            losses = 25,
             faction = "ALLIANCE",
         },
         ["arbeon-emeralddream"] = {
@@ -7421,6 +7412,15 @@ PvPLedgerLadderData.US.rbg = {
             rank = 458,
             wins = 38,
             losses = 39,
+            faction = "ALLIANCE",
+        },
+        ["squirtsnake-tichondrius"] = {
+            displayName = "Squirtsnake-tichondrius",
+            specKey = "",
+            rating = 2050,
+            rank = 250,
+            wins = 37,
+            losses = 25,
             faction = "ALLIANCE",
         },
         ["ssjwanted-gundrak"] = {
