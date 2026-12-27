@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-27",
-    generatedAt = "2026-12-27T06:53:52Z",
+    generatedAt = "2026-12-27T14:15:45Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -41,7 +41,7 @@ PvPLedgerLadderData.US.rbg = {
             ["2700-2799"] = 3,
             ["2800-2899"] = 4,
         },
-        ratedPopulation = 1708,
+        ratedPopulation = 1709,
         titleCutoffs = {
             {
                 pct = 0.1,
