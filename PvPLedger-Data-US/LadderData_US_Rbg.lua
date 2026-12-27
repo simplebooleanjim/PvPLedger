@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-27",
-    generatedAt = "2026-12-27T14:15:45Z",
+    generatedAt = "2026-12-27T18:56:48Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -3767,15 +3767,6 @@ PvPLedgerLadderData.US.rbg = {
             rank = 483,
             wins = 23,
             losses = 22,
-            faction = "ALLIANCE",
-        },
-        ["jimmypop-malganis"] = {
-            displayName = "Jimmypop-malganis",
-            specKey = "",
-            rating = 1847,
-            rank = 480,
-            wins = 22,
-            losses = 5,
             faction = "ALLIANCE",
         },
         ["joke-moonguard"] = {
@@ -8934,6 +8925,15 @@ PvPLedgerLadderData.US.rbg = {
             wins = 18,
             losses = 15,
             faction = "HORDE",
+        },
+        ["àrx-malganis"] = {
+            displayName = "Àrx-malganis",
+            specKey = "",
+            rating = 1847,
+            rank = 480,
+            wins = 22,
+            losses = 5,
+            faction = "ALLIANCE",
         },
         ["ákryz-quelthalas"] = {
             displayName = "Ákryz-quelthalas",
