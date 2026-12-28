@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-28",
-    generatedAt = "2026-12-28T10:25:36Z",
+    generatedAt = "2026-12-28T20:59:47Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -1158,15 +1158,6 @@ PvPLedgerLadderData.US.rbg = {
             wins = 24,
             losses = 9,
             faction = "ALLIANCE",
-        },
-        ["chickenshyt-tichondrius"] = {
-            displayName = "Chickenshyt-tichondrius",
-            specKey = "",
-            rating = 2063,
-            rank = 240,
-            wins = 39,
-            losses = 32,
-            faction = "HORDE",
         },
         ["chooroh-sargeras"] = {
             displayName = "Chooroh-sargeras",
@@ -6008,6 +5999,15 @@ PvPLedgerLadderData.US.rbg = {
             rank = 255,
             wins = 40,
             losses = 35,
+            faction = "HORDE",
+        },
+        ["playerbdwpmz-tichondrius"] = {
+            displayName = "PlayerBDWPMZ-tichondrius",
+            specKey = "",
+            rating = 2063,
+            rank = 240,
+            wins = 39,
+            losses = 32,
             faction = "HORDE",
         },
         ["plexx-zuluhed"] = {
