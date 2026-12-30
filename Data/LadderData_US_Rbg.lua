@@ -2,12 +2,12 @@
 PvPLedgerLadderData = PvPLedgerLadderData or {}
 PvPLedgerLadderData.US = PvPLedgerLadderData.US or {}
 PvPLedgerLadderData.US.rbg = {
-    snapshotId = "us-rbg-s42-2026-12-29",
+    snapshotId = "us-rbg-s42-2026-12-30",
     region = "US",
     bracket = "rbg",
     season = 42,
-    snapshotDate = "2026-12-29",
-    generatedAt = "2026-12-29T19:12:21Z",
+    snapshotDate = "2026-12-30",
+    generatedAt = "2026-12-30T07:20:34Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -1933,6 +1933,15 @@ PvPLedgerLadderData.US.rbg = {
             losses = 34,
             faction = "ALLIANCE",
         },
+        ["duachella-lethon"] = {
+            displayName = "Duachella-lethon",
+            specKey = "",
+            rating = 2549,
+            rank = 39,
+            wins = 60,
+            losses = 6,
+            faction = "ALLIANCE",
+        },
         ["dubsteap-moonguard"] = {
             displayName = "Dubsteap-moon-guard",
             specKey = "",
@@ -1940,15 +1949,6 @@ PvPLedgerLadderData.US.rbg = {
             rank = 417,
             wins = 24,
             losses = 9,
-            faction = "ALLIANCE",
-        },
-        ["dulapeep-lethon"] = {
-            displayName = "Dulapeep-lethon",
-            specKey = "",
-            rating = 2549,
-            rank = 39,
-            wins = 60,
-            losses = 6,
             faction = "ALLIANCE",
         },
         ["dupavex-stormrage"] = {
