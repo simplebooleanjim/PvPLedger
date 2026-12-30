@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-30",
-    generatedAt = "2026-12-30T15:26:52Z",
+    generatedAt = "2026-12-30T21:35:52Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -3065,7 +3065,7 @@ PvPLedgerLadderData.US.rbg = {
             rank = 975,
             wins = 13,
             losses = 12,
-            faction = "HORDE",
+            faction = "ALLIANCE",
         },
         ["hanzawa-tichondrius"] = {
             displayName = "Hanzawa-tichondrius",
