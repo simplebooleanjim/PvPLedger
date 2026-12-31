@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2026-12-31",
-    generatedAt = "2026-12-31T01:58:54Z",
+    generatedAt = "2026-12-31T09:10:50Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1001,
@@ -6001,15 +6001,6 @@ PvPLedgerLadderData.US.rbg = {
             losses = 35,
             faction = "HORDE",
         },
-        ["playerbdwpmz-tichondrius"] = {
-            displayName = "PlayerBDWPMZ-tichondrius",
-            specKey = "",
-            rating = 2063,
-            rank = 240,
-            wins = 39,
-            losses = 32,
-            faction = "HORDE",
-        },
         ["plexx-zuluhed"] = {
             displayName = "Plexx-zuluhed",
             specKey = "",
@@ -7404,6 +7395,15 @@ PvPLedgerLadderData.US.rbg = {
             wins = 38,
             losses = 39,
             faction = "ALLIANCE",
+        },
+        ["squawktuah-tichondrius"] = {
+            displayName = "Squawktuah-tichondrius",
+            specKey = "",
+            rating = 2063,
+            rank = 240,
+            wins = 39,
+            losses = 32,
+            faction = "HORDE",
         },
         ["squirtsnake-tichondrius"] = {
             displayName = "Squirtsnake-tichondrius",
