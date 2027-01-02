@@ -7,7 +7,7 @@ PvPLedgerLadderData.US.rbg = {
     bracket = "rbg",
     season = 42,
     snapshotDate = "2027-01-02",
-    generatedAt = "2027-01-02T07:14:48Z",
+    generatedAt = "2027-01-02T14:37:53Z",
     source = "blizzard-api",
     overall = {
         listedCount = 1000,
@@ -1786,7 +1786,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2112,
             rank = 200,
             wins = 43,
-            losses = 39,
+            losses = 41,
             faction = "HORDE",
         },
         ["dracomcfly-quelthalas"] = {
@@ -2596,7 +2596,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2048,
             rank = 257,
             wins = 94,
-            losses = 109,
+            losses = 112,
             faction = "HORDE",
         },
         ["freakuency-sargeras"] = {
@@ -3163,7 +3163,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2130,
             rank = 186,
             wins = 41,
-            losses = 41,
+            losses = 43,
             faction = "HORDE",
         },
         ["hoonster-tichondrius"] = {
@@ -3811,7 +3811,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2213,
             rank = 129,
             wins = 69,
-            losses = 78,
+            losses = 80,
             faction = "ALLIANCE",
         },
         ["julesx-nordrassil"] = {
@@ -4765,7 +4765,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2210,
             rank = 132,
             wins = 75,
-            losses = 81,
+            losses = 84,
             faction = "ALLIANCE",
         },
         ["mandyfire-quelthalas"] = {
@@ -5197,7 +5197,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 1844,
             rank = 483,
             wins = 39,
-            losses = 63,
+            losses = 66,
             faction = "HORDE",
         },
         ["mïsstres-area52"] = {
@@ -6250,7 +6250,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 1801,
             rank = 565,
             wins = 24,
-            losses = 56,
+            losses = 59,
             faction = "ALLIANCE",
         },
         ["quickshot-ragnaros"] = {
@@ -6592,7 +6592,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2254,
             rank = 108,
             wins = 116,
-            losses = 99,
+            losses = 102,
             faction = "ALLIANCE",
         },
         ["rtlx-area52"] = {
@@ -7078,7 +7078,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2145,
             rank = 177,
             wins = 61,
-            losses = 60,
+            losses = 62,
             faction = "HORDE",
         },
         ["skylartko-tichondrius"] = {
@@ -7141,7 +7141,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2206,
             rank = 133,
             wins = 93,
-            losses = 90,
+            losses = 92,
             faction = "ALLIANCE",
         },
         ["slyhealz-skywall"] = {
@@ -7393,7 +7393,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2063,
             rank = 241,
             wins = 39,
-            losses = 32,
+            losses = 34,
             faction = "HORDE",
         },
         ["squirtsnake-tichondrius"] = {
@@ -7627,7 +7627,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2126,
             rank = 190,
             wins = 51,
-            losses = 49,
+            losses = 51,
             faction = "HORDE",
         },
         ["tarrekx-stormrage"] = {
@@ -8329,7 +8329,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2236,
             rank = 114,
             wins = 62,
-            losses = 49,
+            losses = 51,
             faction = "ALLIANCE",
         },
         ["voidscriptz-tichondrius"] = {
@@ -8860,7 +8860,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2187,
             rank = 145,
             wins = 62,
-            losses = 66,
+            losses = 68,
             faction = "ALLIANCE",
         },
         ["zulrakan-nemesis"] = {
@@ -8896,7 +8896,7 @@ PvPLedgerLadderData.US.rbg = {
             rating = 2021,
             rank = 285,
             wins = 33,
-            losses = 42,
+            losses = 44,
             faction = "ALLIANCE",
         },
         ["ßønês-area52"] = {
